@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFlex - Your Future, Flexible.</title>
+    <meta name="description" content="Modern and flexible online tutoring platform.">
+    <link rel="icon" href="./public/logo.svg" type="image/svg+xml">
+    
+    <link rel="stylesheet" href="./src/styles/variables.css">
+    <link rel="stylesheet" href="./src/styles/base.css">
+    <link rel="stylesheet" href="./src/styles/layout.css">
+    <link rel="stylesheet" href="./src/styles/components.css">
+    <link rel="stylesheet" href="./src/styles/animations.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        <header id="app-header"></header>
+        <main id="root"></main>
+        <footer id="app-footer"></footer>
+    </div>
+
+    <div id="modal-root"></div>
+    <div id="notification-root"></div>
+
+    <script type="module" src="./src/app.js"></script>
+</body>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyDvGK3vBSofR0jQ-pJ8747RKT6NJfFKW0s",
+    authDomain: "vs-eduflex.firebaseapp.com",
+    projectId: "vs-eduflex",
+    storageBucket: "vs-eduflex.firebasestorage.app",
+    messagingSenderId: "994994075892",
+    appId: "1:994994075892:web:38711228d21d07dc3a06a1",
+    measurementId: "G-5VEC5FQHYH"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+
+</html>

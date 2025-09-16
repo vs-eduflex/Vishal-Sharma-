@@ -1,0 +1,39 @@
+:root {
+  /* Color Palette */
+  --primary-color: #4F46E5; /* Soft Indigo */
+  --primary-color-dark: #4338CA;
+  --secondary-color: #FB7185; /* Warm Salmon */
+  --accent-color: #FACC15; /* Yellow */
+  --background-color: #F8FAFC;
+  --surface-color: #FFFFFF;
+  --text-color: #1E293B;
+  --text-muted-color: #64748B;
+  --border-color: #E2E8F0;
+
+  /* Typography */
+  --font-family: 'Poppins', sans-serif;
+  --header-font-weight: 700;
+  --body-font-weight: 400;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 64px;
+
+  /* Borders & Shadows */
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 16px;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Transitions */
+  --transition-fast: all 0.2s ease-in-out;
+  --transition-slow: all 0.4s ease-in-out;
+}
+
+
